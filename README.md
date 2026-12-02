@@ -28,7 +28,7 @@
 ```
 ╔════════════════════════════════════════════════════════════════╗
 ║                                                                ║
-║     LV.11   EXP 14,997   REPOS 45   ALLIES 115   QUESTS 9      ║
+║     LV.11   EXP 15,087   REPOS 45   ALLIES 114   QUESTS 9      ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
 ```
@@ -119,7 +119,7 @@
 </div>
 
 > 🗝️ *Some quests are hidden in private dungeons...*
-<sub>⏱ Auto-generated from `quests.yml` · last update: 2026-12-01 09:37 UTC</sub>
+<sub>⏱ Auto-generated from `quests.yml` · last update: 2026-12-02 16:28 UTC</sub>
 
 <!-- QUEST_LOG:END -->
 
