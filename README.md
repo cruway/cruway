@@ -28,7 +28,7 @@
 ```
 ╔════════════════════════════════════════════════════════════════╗
 ║                                                                ║
-║     LV.11   EXP 16,894   REPOS 45   ALLIES 118   QUESTS 9      ║
+║     LV.11   EXP 17,061   REPOS 45   ALLIES 116   QUESTS 9      ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
 ```
@@ -106,9 +106,9 @@
 
 | Status | Quest | Description | Tech | Updated |
 |:------:|-------|-------------|------|:-------:|
-| 🔥 | **novel_forge** 🆕 | Offline-first visual novel engine with No-Code editor | `Flutter` `Dart` | 3d ago |
+| 🔥 | **novel_forge** 🆕 | Offline-first visual novel engine with No-Code editor | `Flutter` `Dart` | today |
 | 🔥 | **novel_game** | 月刊アビス — Occult mystery visual novel game | `Flutter` `Dart` `Flame` | 2mo ago |
-| 🔥 | **devquest** 🆕 | RPG-style gamified developer task manager | `Godot` `C#` | 6d ago |
+| 🔥 | **devquest** | RPG-style gamified developer task manager | `Godot` `C#` | 7d ago |
 | ⚡ | **japan-loto-predictor** | Lottery prediction engine with statistical analysis | `Python` `AI/ML` | 7mo ago |
 | ⚡ | **study-tool** | System Design Master — interview prep toolkit | `TypeScript` | 3mo ago |
 | ⚡ | **ebook_ocr** | Personal eBook OCR — Kindle/Kyobo/RIDI capture + PDF extraction | `Python` `Vision OCR` | 5mo ago |
@@ -119,7 +119,7 @@
 </div>
 
 > 🗝️ *Some quests are hidden in private dungeons...*
-<sub>⏱ Auto-generated from `quests.yml` · last update: 2026-12-26 00:42 UTC</sub>
+<sub>⏱ Auto-generated from `quests.yml` · last update: 2026-12-27 00:12 UTC</sub>
 
 <!-- QUEST_LOG:END -->
 
